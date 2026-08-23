@@ -1,10 +1,17 @@
 import { createContext, useEffect, useState } from "react";
 
+<<<<<<< HEAD
 import { ShoppingProducts } from "./shopping-product";
 
 import axios from "axios";
 
 
+=======
+import {ShoppingProducts} from "./shopping-product";
+
+import axios from "axios";
+
+>>>>>>> 9197c1891986768f5fbbd59b5768f83f7013ed31
 export let CategoryContext = createContext(null)
 
 export function ShoppingIndex(){
@@ -128,11 +135,15 @@ function GetProductId(id){
         </nav>
         <main className="col-10 p-5">
 
+<<<<<<< HEAD
           <CategoryContext value={categoryName}>
 
             <ShoppingProducts onAddToCartClick={GetProductId} />
 
           </CategoryContext>
+=======
+          <CategoryContext value={categoryName}>ShoppingProducts onAddToCartClick</CategoryContext>
+>>>>>>> 9197c1891986768f5fbbd59b5768f83f7013ed31
 
         </main>
       </section>
